@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSE 數學 Paper 2｜衝刺複習系統</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$']], processEscapes: true },
+      svg: { fontCache: 'global' },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
+      startup: { typeset: false }
+    };
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" data-nav="home" role="button" tabindex="0">
+        <div class="brand-mark">∑</div>
+        <div class="brand-text">
+          <strong>DSE 數學衝刺</strong>
+          <span>Paper 2 · 20 單元 · 2012–2025 真題</span>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-btn active" data-nav="home">🏠 首頁</button>
+        <button class="nav-btn" data-nav="units">📚 單元練習</button>
+        <button class="nav-btn" data-nav="mistakes">📕 錯題本 <span class="nav-badge" id="dueBadge">0</span></button>
+        <button class="nav-btn" data-nav="growth">📈 成長紀錄</button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="streak-chip" title="連續打卡天數">🔥 <b id="streakVal">0</b></div>
+        <div class="level-chip" title="經驗值 / 等級">
+          <div class="level-badge" id="levelVal">Lv.1</div>
+          <div class="xp-bar"><div class="xp-fill" id="xpFill"></div></div>
+        </div>
+        <button class="checkin-btn" data-action="checkin" id="checkinBtn">✅ 今日打卡</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <div id="toastWrap" class="toast-wrap"></div>
+  <div id="modalRoot"></div>
+
+  <script src="vendor/mathjax/tex-svg.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
